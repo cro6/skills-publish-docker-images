@@ -29,5 +29,8 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/cro6/skills-publish-docker-images/stackoverflown:main
-          provenance: false
+          platforms: linux/amd64,linux/arm64
+          tags: |
+            ghcr.io/cro6/skills-publish-docker-images/stackoverflown:main
+            ghcr.io/cro6/skills-publish-docker-images/stackoverflown:${{ github.sha }}
+      
